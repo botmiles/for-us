@@ -1,0 +1,1 @@
+document.body.addEventListener('click',()=>music.play().catch(()=>{}),{once:true});maybe.onmouseover=()=>{maybe.style.transform=`translate(${Math.random()*240-120}px,${Math.random()*120-60}px)`};yes.onclick=()=>{celebrate.style.display='flex'};

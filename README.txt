@@ -1,0 +1,1 @@
+Rename images to photo1.jpg photo2.jpg photo3.jpg and song to music.mp3
